@@ -1,0 +1,49 @@
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.monospace {
+  font-family: 'SF Mono', 'Menlo', 'Consolas', 'Liberation Mono', monospace;
+}
+
+.cm-editor {
+  height: 100%;
+  font-size: var(--code-size, 14px);
+}
+
+.cm-editor.cm-focused {
+  outline: none;
+}
+
+.console-scroll {
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.cm-editor .cm-activeLine, .cm-editor .cm-activeLineGutter {
+  background-color: rgba(var(--v-theme-secondary), .09);
+}
+.cm-editor .cm-cursor { border-left-color: rgb(var(--v-theme-secondary)); }
+.cm-editor .cm-scroller { line-height: 1.6; }
+.cm-editor .cm-gutters {
+  color: rgba(var(--v-theme-on-surface), .54);
+  background-color: rgb(var(--v-theme-surface));
+  border-right: 1px solid rgba(var(--v-theme-on-surface), .08);
+}
+.cm-editor .cm-line { padding-inline: 12px; }
+.cm-editor .cm-content { padding-block: 10px; }
+
+.v-application {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.v-application .v-btn { letter-spacing: normal; border-radius: 10px; }
+.ide-page .v-card { border-radius: 16px; }
+.ide-page .v-field { border-radius: 9px; }
+

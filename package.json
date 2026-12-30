@@ -1,0 +1,45 @@
+{
+  "name": "online-ide",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Browser online IDE (Python / Java / C++) powered by WebAssembly. Vue 3 + Vuetify 3.",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/copy-assets.mjs",
+    "copy:assets": "node scripts/copy-assets.mjs",
+    "build:bridge": "node scripts/build-bridge.mjs",
+    "dev": "vite",
+    "build": "node scripts/copy-assets.mjs && node scripts/build-bridge.mjs && vite build",
+    "serve": "node scripts/serve.mjs",
+    "build:web": "vite build --mode web",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.20.4",
+    "@codemirror/lang-cpp": "^6.0.2",
+    "@codemirror/lang-java": "^6.0.1",
+    "@codemirror/lang-python": "^6.1.6",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/theme-one-dark": "^6.1.2",
+    "@codemirror/view": "^6.44.5",
+    "@lezer/highlight": "^1.2.5",
+    "@mdi/js": "^7.4.47",
+    "codemirror": "^6.0.1",
+    "fflate": "^0.8.4",
+    "vue": "^3.5.13",
+    "vue-codemirror": "^6.1.1",
+    "vue-router": "^4.5.0",
+    "vuetify": "^3.7.19"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "@yowasp/clang": "21.1.4-3",
+    "pyodide": "0.27.8",
+    "sass": "^1.83.0",
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
